@@ -1,3 +1,5 @@
+![Shiptrace](docs/assets/banner.webp)
+
 <div align="center">
 
 # SHIPTRACE
@@ -14,7 +16,7 @@ Shiptrace turns recent public GitHub activity into a clear product story, a pers
 
 </div>
 
-![Shiptrace product preview](docs/assets/shiptrace-preview.svg)
+![Shiptrace home page](docs/assets/home.webp)
 
 ## Why Shiptrace exists
 
@@ -38,6 +40,8 @@ It does not clone repositories, download source code, inspect diffs, or claim im
 - LinkedIn and X copy with clipboard feedback
 - A 1200×630 dynamic Open Graph card
 - A deterministic fallback report when the AI provider is unavailable
+
+![Example trace: headline, metrics, and highlights](docs/assets/example-trace.webp)
 
 ## Product principles
 
